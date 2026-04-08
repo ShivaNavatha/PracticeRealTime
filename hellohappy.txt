@@ -1,0 +1,3 @@
+This is the new text entered from the command using Vi command
+Just entered the normal text and practicing the gIT 
+
